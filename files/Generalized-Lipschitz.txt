@@ -1,0 +1,9 @@
+@article{kovalev2026generalizedlipschitz,
+  title={Near-Optimal Methods for Generalized Lipschitz Convex Optimization},
+  author={Kovalev, Dmitry and Malinovsky, Grigory},
+  journal={arXiv preprint arXiv:2611.20318},
+  year={2026},
+  eprint={2611.20318},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2611.20318}
+}

@@ -1,0 +1,9 @@
+@article{malinovsky2026byzantinerobustmuon,
+  title={Byzantine-Robust Muon: Resilient Momentum Orthogonalization for Distributed Learning},
+  author={Malinovsky, Grigory and Demidovich, Yury and Richt{\'a}rik, Peter},
+  journal={arXiv preprint arXiv:2611.13137},
+  year={2026},
+  eprint={2611.13137},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2611.13137}
+}
